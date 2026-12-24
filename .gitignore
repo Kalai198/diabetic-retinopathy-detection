@@ -1,0 +1,10 @@
+dataset/
+models/
+uploads/
+instance/
+preprocessed/
+results/*.pdf
+__pycache__/
+*.db
+*.zip
+.env

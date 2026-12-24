@@ -1,0 +1,10 @@
+tensorflow
+opencv-python
+numpy
+matplotlib
+seaborn
+scikit-learn
+flask
+flask-sqlalchemy
+fpdf2
+pillow
